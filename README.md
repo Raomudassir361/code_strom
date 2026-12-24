@@ -27,3 +27,4 @@ View your app in AI Studio: https://ai.studio/apps/08473dfb-44ab-47cf-8638-b7b60
 The app can start without `.env`, but database-backed features will be unavailable until MongoDB is configured.
 
 To run the folders separately, start `npm --prefix backend run dev` and `npm --prefix client run dev` in separate terminals. The Vite client proxies `/api` requests to the backend.
+# code_strom
