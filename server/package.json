@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "node -e \"process.env.SERVE_FRONTEND='false'; import('./index.js')\"",
     "start": "node -e \"process.env.SERVE_FRONTEND='false'; import('./index.js')\"",
+    "vercel-build": "npm --prefix ../client run build",
     "test": "node --test tests/*.test.js",
     "lint": "node scripts/checkSyntax.js"
   },

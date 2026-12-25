@@ -86,6 +86,9 @@ async function setupFrontend() {
   } else {
     const distDir = path.join(clientDir, 'dist');
     app.use(express.static(distDir));
+    app.get('/favicon.ico', (_req, res) => {
+      res.redirect(308, '/favicon.svg');
+    });
     app.get('/{*splat}', (_req, res) => {
       res.sendFile(path.join(distDir, 'index.html'));
     });
