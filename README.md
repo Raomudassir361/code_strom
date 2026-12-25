@@ -16,7 +16,9 @@ This contains everything you need to run your app locally.
 Set the Vercel project Root Directory to the repository root. The root `vercel.json`
 builds `client/` with Vite, publishes its `dist/` files, and includes that build
 in the Express function so the server-side SPA fallback can serve React Router
-routes. Keep the generated `client/dist/` directory out of source control.
+routes. Its `outputDirectory` is `client/dist`; this overrides any dashboard
+setting such as `build`. Keep the generated `client/dist/` directory out of
+source control.
 
 View your app in AI Studio: https://ai.studio/apps/08473dfb-44ab-47cf-8638-b7b60539ff36
 
